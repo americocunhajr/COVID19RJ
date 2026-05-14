@@ -61,11 +61,12 @@ Em formato BibTeX:
 
 ```
 @misc{COVID19RJGitHub,
-   title        = { {COVID19}: {O}bserva\'{o}rio {F}luminense},
+   title        = { {COVID19: Observa\'{o}rio Fluminense} },
    year         = {2022},
    publisher    = {GitHub},
    journal      = {GitHub repository},
    howpublished = {https://americocunhajr.github.io/COVID19RJ},
+   doi          = {10.5281/zenodo.20182810},
 }
 ```
 
